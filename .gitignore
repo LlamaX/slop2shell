@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Local additions: agent instructions & secrets (never publish) ---
+agent.md
+AGENT.md
+CLAUDE.md
+.claude/
+.pi/
+
+*.pem
+*.key
+*.p12
+credentials.json
+secrets/
+
+# OS junk
+.DS_Store
+Thumbs.db
